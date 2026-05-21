@@ -1,0 +1,172 @@
+<!-- <div class="flex justify-center items-center mt-30">
+  <div class="flex flex-col gap-10 border rounded-sm border-red-100 p-10 bg-red-200 shadow-2xl">
+    <form [formGroup]="form" (submit)="submit()">
+      <h2 class="text-3xl font-bold text-red-300">Sign Up</h2>
+
+      <div class="flex flex-col gap-2">
+        <div class="flex flex-col gap-2">
+          <label for="email">Email</label>
+          <input id="email" type="email" formControlName="email" class="border border-red-400 rounded-sm"/>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="password">Password</label>
+          <input id="password" type="password" formControlName="password" class="border border-red-400 rounded-sm"/>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" type="password" formControlName="confirmPassword" class="border border-red-400 rounded-sm"/>
+        </div>
+
+        <small class="text-red-600">
+      @if (f.email.touched && f.email.errors?.['required']) {
+      L'email est obligatoire
+      }
+      @if (f.email.touched && f.email.errors?.['email']) {
+      L'email n'est pas correct
+      }
+    </small>
+        
+        <button class="border rounded-sm border-red-100 bg-red-300">Sign Up</button>
+    </div>
+    </form>
+  </div>
+</div> -->
+<div class="flex justify-center items-center mt-5">
+    <form [formGroup]="form" (submit)="submit()">
+      <h2>Welcome on board!</h2>
+    
+      <div class="control">
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" formControlName="email" />
+      </div>
+    
+      <div class="control-row">
+        <div class="control">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            name="password"
+            formControlName="password"
+          />
+        </div>
+    
+        <div class="control">
+          <label for="confirm-password">Confirm Password</label>
+          <input
+            id="confirm-password"
+            type="password"
+            name="confirm-password"
+            formControlName="confirmPassword"
+          />
+        </div>
+      </div>
+    
+      <hr />
+    
+      <div>
+        <div class="control-row">
+          <div class="control">
+            <label for="first-name">First Name</label>
+            <input
+              type="text"
+              id="first-name"
+              name="first-name"
+            />
+          </div>
+    
+          <div class="control">
+            <label for="last-name">Last Name</label>
+            <input
+              type="text"
+              id="last-name"
+              name="last-name"
+            />
+          </div>
+        </div>
+    
+        <fieldset>
+          <legend>Your Address</legend>
+    
+          <div class="control-row">
+            <div class="control">
+              <label for="street">Street</label>
+              <input type="text" id="street" name="street" />
+            </div>
+    
+            <div class="control">
+              <label for="number">Number</label>
+              <input type="text" id="number" name="number" />
+            </div>
+          </div>
+    
+          <div class="control-row">
+            <div class="control">
+              <label for="postal-code">Postal Code</label>
+              <input type="text" id="postal-code" name="postal-code" />
+            </div>
+    
+            <div class="control">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city" />
+            </div>
+          </div>
+        </fieldset>
+      </div>
+    
+      <hr />
+    
+      <fieldset>
+        <legend>How did you find us?</legend>
+        <div class="control">
+          <input
+            type="checkbox"
+            id="google"
+            name="acquisition"
+            value="google"
+          />
+          <label for="google">Google</label>
+        </div>
+    
+        <div class="control">
+          <input
+            type="checkbox"
+            id="friend"
+            name="acquisition"
+            value="friend"
+          />
+          <label for="friend">Referred by friend</label>
+        </div>
+    
+        <div class="control">
+          <input
+            type="checkbox"
+            id="other"
+            name="acquisition"
+            value="other"
+          />
+          <label for="other">Other</label>
+        </div>
+      </fieldset>
+    
+      <div class="control-row">
+        <div class="control">
+          <label for="terms-and-conditions">
+            <input
+              type="checkbox"
+              id="terms-and-conditions"
+              name="terms"
+            />
+            I agree to the terms and conditions
+          </label>
+        </div>
+      </div>
+    
+      <p class="form-actions">
+        <button type="reset" class="button button-flat">Reset</button>
+        <button type="submit" class="button">Sign up</button>
+      </p>
+    </form>
+</div>
